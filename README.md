@@ -1,4 +1,4 @@
-# Open source by Boffin Coders
+# Open Source by Boffin Coders
 
 Source of [boffincoders.github.io](https://boffincoders.github.io/), the home page for open-source packages by [Boffin Coders](https://boffincoders.com):
 
