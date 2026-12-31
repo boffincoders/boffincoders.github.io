@@ -4,3 +4,6 @@ Sitemap: https://boffincoders.github.io/sitemap.xml
 Sitemap: https://boffincoders.github.io/fundamental-analysis/sitemap.xml
 Sitemap: https://boffincoders.github.io/akamai-netstorageapi-typescript/sitemap.xml
 Sitemap: https://boffincoders.github.io/durable_queue/sitemap.xml
+Sitemap: https://boffincoders.github.io/document_viewer_plus/sitemap.xml
+Sitemap: https://boffincoders.github.io/expandable_animation/sitemap.xml
+Sitemap: https://boffincoders.github.io/merry_go_round_carousel/sitemap.xml
